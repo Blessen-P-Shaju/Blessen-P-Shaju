@@ -26,7 +26,7 @@ I build practical, data-driven solutions and explore software development, Linux
 
 </td>
 <td width="38%" valign="bottom" align="center" style="padding:24px 24px 0 0;">
-<img src="assets/blessen-hero-cutout.png" alt="Blessen P Shaju" width="360" style="display:block;border-radius:12px 12px 0 0;" />
+
 </td>
 </tr>
 </table>
