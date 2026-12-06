@@ -1,69 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Blessen P. Shaju — Full-Stack Web Developer and AI-Driven Systems Builder">
   <defs>
-    <!-- Base Deep Slate Canvas -->
+    <!-- Locked Midnight Navy-Blue Canvas -->
     <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#090E1A" />
       <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#111936" />
+      <stop offset="100%" stop-color="#111D3A" />
     </linearGradient>
 
-    <!-- Animated Mesh Glows -->
-    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42" />
-      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.12" />
+    <!-- Animated Blue Mesh Glows -->
+    <radialGradient id="orb-royal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.40" />
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
     </radialGradient>
 
     <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.36" />
-      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10" />
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.10" />
       <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34" />
-      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.08" />
+    <radialGradient id="orb-sky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Animated Flowing Wave Gradients -->
+    <!-- Animated Flowing Blue Wave Gradients -->
     <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.0" />
-      <stop offset="30%" stop-color="#6366F1" stop-opacity="0.35" />
-      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.0" />
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#3B82F6" stop-opacity="0.35" />
+      <stop offset="65%" stop-color="#06B6D4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
       <animate attributeName="x1" values="-40%;40%;-40%" dur="14s" repeatCount="indefinite" />
       <animate attributeName="x2" values="60%;140%;60%" dur="14s" repeatCount="indefinite" />
     </linearGradient>
 
     <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.0" />
-      <stop offset="35%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.0" />
+      <stop offset="35%" stop-color="#2563EB" stop-opacity="0.28" />
       <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.0" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.0" />
       <animate attributeName="x1" values="20%;-40%;20%" dur="18s" repeatCount="indefinite" />
       <animate attributeName="x2" values="120%;60%;120%" dur="18s" repeatCount="indefinite" />
     </linearGradient>
 
-    <!-- Editorial Title & Accent Gradients -->
+    <!-- Editorial Blue Accent Gradient -->
     <linearGradient id="title-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#06B6D4" />
-      <stop offset="50%" stop-color="#6366F1" />
-      <stop offset="100%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#3B82F6" />
       <animate attributeName="x1" values="0%;50%;0%" dur="10s" repeatCount="indefinite" />
       <animate attributeName="x2" values="100%;150%;100%" dur="10s" repeatCount="indefinite" />
     </linearGradient>
 
     <linearGradient id="border-glow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55" />
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.55" />
     </linearGradient>
 
     <!-- Subtle Architectural Grid Pattern -->
     <pattern id="tech-grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.08" />
-      <circle cx="0" cy="0" r="1.1" fill="#6366F1" fill-opacity="0.18" />
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#93C5FD" stroke-width="0.6" stroke-opacity="0.08" />
+      <circle cx="0" cy="0" r="1.1" fill="#3B82F6" fill-opacity="0.22" />
     </pattern>
 
     <!-- Rounded Frame Clip -->
@@ -78,7 +78,7 @@
     <rect width="1200" height="320" fill="url(#tech-grid)" />
 
     <!-- Animated Mesh Gradient Orbs -->
-    <ellipse cx="220" cy="70" rx="340" ry="220" fill="url(#orb-indigo)">
+    <ellipse cx="220" cy="70" rx="340" ry="220" fill="url(#orb-royal)">
       <animate attributeName="cx" values="220;320;180;220" dur="16s" repeatCount="indefinite" />
       <animate attributeName="cy" values="70;120;50;70" dur="16s" repeatCount="indefinite" />
     </ellipse>
@@ -88,7 +88,7 @@
       <animate attributeName="cy" values="95;60;140;95" dur="19s" repeatCount="indefinite" />
     </ellipse>
 
-    <ellipse cx="640" cy="280" rx="380" ry="190" fill="url(#orb-violet)">
+    <ellipse cx="640" cy="280" rx="380" ry="190" fill="url(#orb-sky)">
       <animate attributeName="cx" values="640;740;540;640" dur="22s" repeatCount="indefinite" />
       <animate attributeName="ry" values="190;220;175;190" dur="22s" repeatCount="indefinite" />
     </ellipse>
@@ -123,31 +123,30 @@
     </path>
 
     <!-- Minimalist Geometric Telemetry Nodes (Right Editorial Accent) -->
-    <g transform="translate(960, 64)" opacity="0.85">
-      <rect x="0" y="0" width="168" height="168" rx="14" fill="#0B1120" fill-opacity="0.55" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1" />
-      <circle cx="84" cy="84" r="56" fill="none" stroke="#06B6D4" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="4 6">
+    <g transform="translate(960, 64)" opacity="0.9">
+      <rect x="0" y="0" width="168" height="168" rx="14" fill="#0B1120" fill-opacity="0.65" stroke="#3B82F6" stroke-opacity="0.32" stroke-width="1" />
+      <circle cx="84" cy="84" r="56" fill="none" stroke="#06B6D4" stroke-width="1" stroke-opacity="0.28" stroke-dasharray="4 6">
         <animateTransform attributeName="transform" type="rotate" from="0 84 84" to="360 84 84" dur="28s" repeatCount="indefinite" />
       </circle>
-      <circle cx="84" cy="84" r="38" fill="none" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.45" stroke-dasharray="18 8 4 8">
+      <circle cx="84" cy="84" r="38" fill="none" stroke="#3B82F6" stroke-width="1.2" stroke-opacity="0.5" stroke-dasharray="18 8 4 8">
         <animateTransform attributeName="transform" type="rotate" from="360 84 84" to="0 84 84" dur="18s" repeatCount="indefinite" />
       </circle>
       <polygon points="84,56 108,70 108,98 84,112 60,98 60,70" fill="none" stroke="url(#title-accent)" stroke-width="1.6" />
-      <circle cx="84" cy="84" r="5" fill="#06B6D4">
+      <circle cx="84" cy="84" r="5" fill="#38BDF8">
         <animate attributeName="r" values="4.5;6.5;4.5" dur="3.5s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.75;1;0.75" dur="3.5s" repeatCount="indefinite" />
       </circle>
-      <!-- Corner micro-ticks -->
       <path d="M14,22 L14,14 L22,14 M146,14 L154,14 L154,22 M14,146 L14,154 L22,154 M146,154 L154,154 L154,146"
-            fill="none" stroke="#06B6D4" stroke-width="1.2" stroke-opacity="0.5" />
+            fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.55" />
     </g>
 
     <!-- Editorial Eyebrow Pill -->
     <g transform="translate(72, 62)">
-      <rect x="0" y="0" width="332" height="28" rx="14" fill="#1E293B" fill-opacity="0.75" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="#06B6D4">
+      <rect x="0" y="0" width="332" height="28" rx="14" fill="#0B1120" fill-opacity="0.80" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#38BDF8">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
       </circle>
-      <text x="28" y="18" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">
+      <text x="28" y="18" fill="#BAE6FD" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">
         RAJAGIRI COLLEGE OF SOCIAL SCIENCES
       </text>
     </g>
@@ -165,9 +164,9 @@
     <!-- Headline / Subtitle -->
     <text x="72" y="206" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="500" letter-spacing="0.15">
       Postgraduate Computer Science Student
-      <tspan fill="#6366F1" font-weight="700">  |  </tspan>
-      <tspan fill="#06B6D4" font-weight="600">Full-Stack Web Developer</tspan>
-      <tspan fill="#8B5CF6" font-weight="600"> &amp; AI Systems Builder</tspan>
+      <tspan fill="#3B82F6" font-weight="700">  |  </tspan>
+      <tspan fill="#38BDF8" font-weight="600">Full-Stack Web Developer</tspan>
+      <tspan fill="#93C5FD" font-weight="600"> &amp; AI Systems Builder</tspan>
     </text>
 
     <!-- Subtle Architecture Metadata Footer -->

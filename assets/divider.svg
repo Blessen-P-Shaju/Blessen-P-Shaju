@@ -3,28 +3,28 @@
     <!-- Base Track Gradient -->
     <linearGradient id="track-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0F172A" stop-opacity="0" />
-      <stop offset="15%" stop-color="#1E293B" stop-opacity="0.9" />
-      <stop offset="50%" stop-color="#334155" stop-opacity="0.9" />
-      <stop offset="85%" stop-color="#1E293B" stop-opacity="0.9" />
+      <stop offset="15%" stop-color="#111D3A" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#1E3A8A" stop-opacity="0.7" />
+      <stop offset="85%" stop-color="#111D3A" stop-opacity="0.95" />
       <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Animated Shimmer Beam -->
+    <!-- Animated Blue Shimmer Beam -->
     <linearGradient id="shimmer-grad" x1="-30%" y1="0%" x2="10%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
-      <stop offset="30%" stop-color="#6366F1" stop-opacity="0.95" />
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="1" />
-      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#3B82F6" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0" />
       <animate attributeName="x1" values="-40%;100%" dur="4.5s" repeatCount="indefinite" />
       <animate attributeName="x2" values="0%;140%" dur="4.5s" repeatCount="indefinite" />
     </linearGradient>
 
-    <!-- Soft Glow Filter -->
+    <!-- Soft Blue Glow Halo -->
     <linearGradient id="shimmer-halo" x1="-30%" y1="0%" x2="10%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
       <animate attributeName="x1" values="-40%;100%" dur="4.5s" repeatCount="indefinite" />
       <animate attributeName="x2" values="0%;140%" dur="4.5s" repeatCount="indefinite" />
     </linearGradient>
@@ -40,8 +40,8 @@
   <rect x="0" y="11" width="1200" height="2" rx="1" fill="url(#shimmer-grad)" />
 
   <!-- Center Geometric Diamond Node -->
-  <polygon points="600,6 606,12 600,18 594,12" fill="#0F172A" stroke="#06B6D4" stroke-width="1.5">
-    <animate attributeName="stroke" values="#6366F1;#06B6D4;#8B5CF6;#6366F1" dur="4.5s" repeatCount="indefinite" />
+  <polygon points="600,6 606,12 600,18 594,12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5">
+    <animate attributeName="stroke" values="#3B82F6;#38BDF8;#06B6D4;#3B82F6" dur="4.5s" repeatCount="indefinite" />
   </polygon>
   <circle cx="600" cy="12" r="2" fill="#F8FAFC" />
 </svg>

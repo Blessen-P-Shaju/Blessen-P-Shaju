@@ -8,7 +8,7 @@
   <br /><br />
 
   <!-- Animated Editorial Typography -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3400&pause=1400&color=06B6D4&center=true&vCenter=true&width=820&height=38&lines=Postgraduate+Computer+Science+Student+%40+Rajagiri+College+of+Social+Sciences;Full-Stack+Web+Architecture+%26+Editorial+UI%2FUX+Engineering;Multi-Model+AI+Orchestration+in+Production+Software" alt="Blessen P. Shaju — Role Summary" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3400&pause=1400&color=38BDF8&center=true&vCenter=true&width=820&height=38&lines=Postgraduate+Computer+Science+Student+%40+Rajagiri+College+of+Social+Sciences;Full-Stack+Web+Architecture+%26+Editorial+UI%2FUX+Engineering;Multi-Model+AI+Orchestration+in+Production+Software" alt="Blessen P. Shaju — Role Summary" />
 
 </div>
 
@@ -26,49 +26,25 @@ Postgraduate Computer Science student at **Rajagiri College of Social Sciences**
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <th align="left" width="24%">Project</th>
-    <th align="left" width="46%">Impact Summary</th>
-    <th align="left" width="30%">Core Stack</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>DYUTI 2027</strong><br />
-      <code>dyuti.in</code>
-    </td>
-    <td valign="top">
-      International conference platform engineered for high-concurrency delegate registration, structured editorial delivery, and end-to-end Razorpay payment workflows.
-    </td>
-    <td valign="top">
-      <code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>PHP</code> · <code>SQL</code> · <code>Razorpay</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>RigMaster AI</strong><br />
-      <code>AI Hardware Architect</code>
-    </td>
-    <td valign="top">
-      Full-stack PC assembly and hardware compatibility engine powered by a multi-provider LLM orchestration layer across Gemini, Groq, and DeepSeek.
-    </td>
-    <td valign="top">
-      <code>React</code> · <code>Python</code> · <code>Flask</code> · <code>MongoDB</code> · <code>Gemini</code> · <code>Groq</code> · <code>DeepSeek</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>Lab Activity Reporting System</strong><br />
-      <code>LARS</code>
-    </td>
-    <td valign="top">
-      Institutional web suite streamlining student lab logins, session activity logging, hardware issue tracking, and automated attendance verification.
-    </td>
-    <td valign="top">
-      <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>PHP</code> · <code>MySQL</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+  <a href="https://dyuti.in">
+    <img src="assets/project-dyuti.svg" alt="DYUTI 2027 — International conference web platform" width="100%" />
+  </a>
+
+  <br />
+
+  <a href="https://github.com/Blessen-P-Shaju">
+    <img src="assets/project-rigmaster.svg" alt="RigMaster AI — Full-stack AI-powered PC assembly and hardware compatibility platform" width="100%" />
+  </a>
+
+  <br />
+
+  <a href="https://github.com/Blessen-P-Shaju">
+    <img src="assets/project-lars.svg" alt="Lab Activity Reporting System (LARS) — Institutional lab activity and attendance suite" width="100%" />
+  </a>
+
+</div>
 
 <br />
 
@@ -187,7 +163,7 @@ Postgraduate Computer Science student at **Rajagiri College of Social Sciences**
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=Blessen-P-Shaju&show_icons=true&hide_border=true&bg_color=0F172A&title_color=6366F1&icon_color=06B6D4&text_color=CBD5E1&ring_color=8B5CF6&border_radius=12" alt="GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Blessen-P-Shaju&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=3B82F6&text_color=E2E8F0&ring_color=06B6D4&border_radius=12" alt="GitHub Stats" height="175" />
 
 </div>
 
@@ -200,19 +176,23 @@ Postgraduate Computer Science student at **Rajagiri College of Social Sciences**
 <div align="center">
 
   <a href="https://github.com/Blessen-P-Shaju">
-    <img src="https://img.shields.io/badge/GitHub-Blessen--P--Shaju-0F172A?style=for-the-badge&logo=github&logoColor=06B6D4" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Blessen--P--Shaju-0F172A?style=for-the-badge&labelColor=111D3A&logo=github&logoColor=38BDF8" alt="GitHub" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=6366F1" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&labelColor=111D3A&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=8B5CF6" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&labelColor=111D3A&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
   &nbsp;
   <a href="https://YOUR-PORTFOLIO-URL.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0F172A?style=for-the-badge&logo=vercel&logoColor=06B6D4" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0F172A?style=for-the-badge&labelColor=111D3A&logo=vercel&logoColor=06B6D4" alt="Portfolio" />
   </a>
+
+  <br /><br />
+
+  <img src="assets/divider.svg" alt="" width="100%" />
 
 </div>
