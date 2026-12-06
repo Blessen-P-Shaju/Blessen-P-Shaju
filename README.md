@@ -62,18 +62,6 @@ Postgraduate Computer Science student at **Rajagiri College of Social Sciences**
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
-## GitHub Snapshot
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=Blessen-P-Shaju&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=3B82F6&text_color=E2E8F0&ring_color=06B6D4&border_radius=12" alt="GitHub Stats" height="175" />
-
-</div>
-
-<br />
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
 ## Connect
 
 <div align="center">
