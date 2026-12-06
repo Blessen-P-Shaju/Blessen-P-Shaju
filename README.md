@@ -52,108 +52,11 @@ Postgraduate Computer Science student at **Rajagiri College of Social Sciences**
 
 ## Tech Stack
 
-### Frontend
+<div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="38" alt="React" /><br />
-      <sub>React</sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="38" alt="TypeScript" /><br />
-      <sub>TypeScript</sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="38" alt="Vite" /><br />
-      <sub>Vite</sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="38" alt="Tailwind CSS" /><br />
-      <sub>Tailwind CSS</sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="38" alt="JavaScript" /><br />
-      <sub>JavaScript</sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="38" alt="HTML5" /><br />
-      <sub>HTML5</sub>
-    </td>
-    <td align="center" width="108">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="38" alt="CSS3" /><br />
-      <sub>CSS3</sub>
-    </td>
-  </tr>
-</table>
+  <img src="assets/tech-stack.svg" alt="Technical Stack — Frontend, Backend, Databases, and Systems &amp; Core" width="100%" />
 
-### Backend
-
-<table>
-  <tr>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="38" alt="Python" /><br />
-      <sub>Python</sub>
-    </td>
-    <td align="center" width="112">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/E2E8F0" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" height="38" alt="Flask" />
-      </picture><br />
-      <sub>Flask</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="38" alt="PHP" /><br />
-      <sub>PHP</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="38" alt="Laravel" /><br />
-      <sub>Laravel</sub>
-    </td>
-  </tr>
-</table>
-
-### Databases
-
-<table>
-  <tr>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="38" alt="MySQL" /><br />
-      <sub>MySQL</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="38" alt="Oracle SQL" /><br />
-      <sub>Oracle SQL</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="38" alt="MongoDB" /><br />
-      <sub>MongoDB</sub>
-    </td>
-  </tr>
-</table>
-
-### Systems &amp; Core
-
-<table>
-  <tr>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="38" alt="C" /><br />
-      <sub>C</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="38" alt="C++" /><br />
-      <sub>C++</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="38" alt="Java" /><br />
-      <sub>Java</sub>
-    </td>
-    <td align="center" width="112">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="38" alt="Linux" /><br />
-      <sub>Linux</sub>
-    </td>
-  </tr>
-</table>
+</div>
 
 <br />
 
