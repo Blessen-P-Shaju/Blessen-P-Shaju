@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Blessen P. Shaju — Full-Stack Web Developer and AI-Driven Systems Builder">
+  <defs>
+    <!-- Base Deep Slate Canvas -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111936" />
+    </linearGradient>
+
+    <!-- Animated Mesh Glows -->
+    <radialGradient id="orb-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.36" />
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Animated Flowing Wave Gradients -->
+    <linearGradient id="wave-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.0" />
+      <stop offset="30%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.0" />
+      <animate attributeName="x1" values="-40%;40%;-40%" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="60%;140%;60%" dur="14s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="wave-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.0" />
+      <stop offset="35%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.0" />
+      <animate attributeName="x1" values="20%;-40%;20%" dur="18s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="120%;60%;120%" dur="18s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <!-- Editorial Title & Accent Gradients -->
+    <linearGradient id="title-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+      <animate attributeName="x1" values="0%;50%;0%" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;150%;100%" dur="10s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="border-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55" />
+    </linearGradient>
+
+    <!-- Subtle Architectural Grid Pattern -->
+    <pattern id="tech-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.08" />
+      <circle cx="0" cy="0" r="1.1" fill="#6366F1" fill-opacity="0.18" />
+    </pattern>
+
+    <!-- Rounded Frame Clip -->
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="1200" height="320" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bg-base)" />
+    <rect width="1200" height="320" fill="url(#tech-grid)" />
+
+    <!-- Animated Mesh Gradient Orbs -->
+    <ellipse cx="220" cy="70" rx="340" ry="220" fill="url(#orb-indigo)">
+      <animate attributeName="cx" values="220;320;180;220" dur="16s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="70;120;50;70" dur="16s" repeatCount="indefinite" />
+    </ellipse>
+
+    <ellipse cx="980" cy="95" rx="320" ry="210" fill="url(#orb-cyan)">
+      <animate attributeName="cx" values="980;860;1020;980" dur="19s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="95;60;140;95" dur="19s" repeatCount="indefinite" />
+    </ellipse>
+
+    <ellipse cx="640" cy="280" rx="380" ry="190" fill="url(#orb-violet)">
+      <animate attributeName="cx" values="640;740;540;640" dur="22s" repeatCount="indefinite" />
+      <animate attributeName="ry" values="190;220;175;190" dur="22s" repeatCount="indefinite" />
+    </ellipse>
+
+    <!-- Smooth Flowing Vector Waves -->
+    <path d="M-50,245 C200,175 420,295 680,220 C910,155 1060,250 1250,190 L1250,340 L-50,340 Z"
+          fill="url(#wave-grad-1)" opacity="0.45">
+      <animate attributeName="d"
+        values="M-50,245 C200,175 420,295 680,220 C910,155 1060,250 1250,190 L1250,340 L-50,340 Z;
+                M-50,220 C220,275 450,170 700,235 C930,290 1080,175 1250,225 L1250,340 L-50,340 Z;
+                M-50,245 C200,175 420,295 680,220 C910,155 1060,250 1250,190 L1250,340 L-50,340 Z"
+        dur="14s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M-50,270 C240,210 490,305 760,245 C980,195 1110,270 1250,230 L1250,340 L-50,340 Z"
+          fill="url(#wave-grad-2)" opacity="0.55">
+      <animate attributeName="d"
+        values="M-50,270 C240,210 490,305 760,245 C980,195 1110,270 1250,230 L1250,340 L-50,340 Z;
+                M-50,240 C260,295 510,205 780,260 C1000,305 1120,210 1250,255 L1250,340 L-50,340 Z;
+                M-50,270 C240,210 490,305 760,245 C980,195 1110,270 1250,230 L1250,340 L-50,340 Z"
+        dur="18s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Crisp Vector Wave Hairlines -->
+    <path d="M-50,238 C210,168 430,288 680,214 C910,148 1060,244 1250,184"
+          fill="none" stroke="url(#title-accent)" stroke-width="1.25" stroke-opacity="0.65">
+      <animate attributeName="d"
+        values="M-50,238 C210,168 430,288 680,214 C910,148 1060,244 1250,184;
+                M-50,214 C230,268 460,164 700,228 C930,284 1080,168 1250,218;
+                M-50,238 C210,168 430,288 680,214 C910,148 1060,244 1250,184"
+        dur="14s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Minimalist Geometric Telemetry Nodes (Right Editorial Accent) -->
+    <g transform="translate(960, 64)" opacity="0.85">
+      <rect x="0" y="0" width="168" height="168" rx="14" fill="#0B1120" fill-opacity="0.55" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1" />
+      <circle cx="84" cy="84" r="56" fill="none" stroke="#06B6D4" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="4 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 84 84" to="360 84 84" dur="28s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="84" cy="84" r="38" fill="none" stroke="#8B5CF6" stroke-width="1.2" stroke-opacity="0.45" stroke-dasharray="18 8 4 8">
+        <animateTransform attributeName="transform" type="rotate" from="360 84 84" to="0 84 84" dur="18s" repeatCount="indefinite" />
+      </circle>
+      <polygon points="84,56 108,70 108,98 84,112 60,98 60,70" fill="none" stroke="url(#title-accent)" stroke-width="1.6" />
+      <circle cx="84" cy="84" r="5" fill="#06B6D4">
+        <animate attributeName="r" values="4.5;6.5;4.5" dur="3.5s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.75;1;0.75" dur="3.5s" repeatCount="indefinite" />
+      </circle>
+      <!-- Corner micro-ticks -->
+      <path d="M14,22 L14,14 L22,14 M146,14 L154,14 L154,22 M14,146 L14,154 L22,154 M146,154 L154,154 L154,146"
+            fill="none" stroke="#06B6D4" stroke-width="1.2" stroke-opacity="0.5" />
+    </g>
+
+    <!-- Editorial Eyebrow Pill -->
+    <g transform="translate(72, 62)">
+      <rect x="0" y="0" width="332" height="28" rx="14" fill="#1E293B" fill-opacity="0.75" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="16" cy="14" r="4" fill="#06B6D4">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="18" fill="#CBD5E1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">
+        RAJAGIRI COLLEGE OF SOCIAL SCIENCES
+      </text>
+    </g>
+
+    <!-- Primary Editorial Name -->
+    <text x="72" y="152" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2">
+      Blessen P. Shaju
+    </text>
+
+    <!-- Animated Gradient Accent Rule -->
+    <rect x="72" y="170" width="120" height="3.5" rx="1.75" fill="url(#title-accent)">
+      <animate attributeName="width" values="110;155;110" dur="6s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Headline / Subtitle -->
+    <text x="72" y="206" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="500" letter-spacing="0.15">
+      Postgraduate Computer Science Student
+      <tspan fill="#6366F1" font-weight="700">  |  </tspan>
+      <tspan fill="#06B6D4" font-weight="600">Full-Stack Web Developer</tspan>
+      <tspan fill="#8B5CF6" font-weight="600"> &amp; AI Systems Builder</tspan>
+    </text>
+
+    <!-- Subtle Architecture Metadata Footer -->
+    <text x="72" y="246" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.8">
+      FULL-STACK ARCHITECTURE  ·  UI/UX ENGINEERING  ·  MULTI-MODEL AI WORKFLOWS
+    </text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.5" ry="15.5" fill="none" stroke="url(#border-glow)" stroke-width="1.5" />
+</svg>
