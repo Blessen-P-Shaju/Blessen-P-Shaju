@@ -1,78 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 136" width="1200" height="136" role="img" aria-label="Lab Activity Reporting System (LARS) — Institutional lab tracking and attendance web application">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="Lab Activity Reporting System (LARS) — Institutional lab management and reporting platform">
   <defs>
     <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090E1A" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#111D3A" />
+      <stop offset="0%" stop-color="#0B080A" />
+      <stop offset="55%" stop-color="#14090D" />
+      <stop offset="100%" stop-color="#260A13" />
     </linearGradient>
-    <radialGradient id="card-glow" cx="92%" cy="15%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20" />
-      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    <radialGradient id="card-glow" cx="92%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#B51F3B" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#501021" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B080A" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.52" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.40" />
-      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.52" />
+      <stop offset="0%" stop-color="#B51F3B" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#F04462" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#501021" stop-opacity="0.65" />
     </linearGradient>
     <linearGradient id="accent-bar" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#3B82F6" />
-      <stop offset="100%" stop-color="#06B6D4" />
+      <stop offset="0%" stop-color="#F04462" />
+      <stop offset="100%" stop-color="#B51F3B" />
     </linearGradient>
     <pattern id="card-grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#93C5FD" stroke-width="0.5" stroke-opacity="0.06" />
-      <circle cx="0" cy="0" r="1" fill="#3B82F6" fill-opacity="0.18" />
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#B8AEB2" stroke-width="0.5" stroke-opacity="0.05" />
+      <circle cx="0" cy="0" r="1" fill="#B51F3B" fill-opacity="0.22" />
     </pattern>
     <clipPath id="card-clip">
-      <rect x="0" y="0" width="1200" height="136" rx="14" ry="14" />
+      <rect x="0" y="0" width="1200" height="144" rx="14" ry="14" />
     </clipPath>
   </defs>
 
   <g clip-path="url(#card-clip)">
-    <rect width="1200" height="136" fill="url(#card-bg)" />
-    <rect width="1200" height="136" fill="url(#card-grid)" />
-    <rect width="1200" height="136" fill="url(#card-glow)" />
+    <rect width="1200" height="144" fill="url(#card-bg)" />
+    <rect width="1200" height="144" fill="url(#card-grid)" />
+    <rect width="1200" height="144" fill="url(#card-glow)" />
+    <rect x="0" y="20" width="4" height="104" rx="2" fill="url(#accent-bar)" />
 
-    <!-- Left Accent Bar -->
-    <rect x="0" y="18" width="4" height="100" rx="2" fill="url(#accent-bar)" />
-
-    <!-- Title & Scope Pill -->
-    <text x="34" y="42" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" letter-spacing="-0.3">
+    <text x="34" y="44" fill="#F5F0F1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" letter-spacing="-0.3">
       Lab Activity Reporting System
     </text>
-    <rect x="368" y="23" width="60" height="22" rx="11" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.5" stroke-width="1" />
-    <text x="398" y="37.5" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="368" y="25" width="60" height="22" rx="11" fill="#16090D" stroke="#B51F3B" stroke-opacity="0.65" stroke-width="1" />
+    <text x="398" y="39.5" text-anchor="middle" fill="#F04462" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
       LARS
     </text>
 
-    <!-- Right Editorial Index -->
-    <text x="1166" y="38" text-anchor="end" fill="#60A5FA" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">
-      03  //  INSTITUTIONAL SUITE
+    <text x="1166" y="40" text-anchor="end" fill="#B8AEB2" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">
+      03  //  INSTITUTIONAL SYSTEM
     </text>
 
-    <!-- Sharp 1-Line Impact Summary -->
-    <text x="34" y="71" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
-      Institutional web suite automating student lab logins, session activity tracking, hardware issue reporting, and real-time attendance verification.
+    <text x="34" y="75" fill="#B8AEB2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
+      Institutional lab management and reporting application for student logins, session tracking, issue reporting, and PDF attendance logs.
     </text>
 
-    <!-- Stack Pills -->
-    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#93C5FD">
-      <rect x="34" y="92" width="60" height="24" rx="6" fill="#0B1120" stroke="#1D4ED8" stroke-opacity="0.65" stroke-width="1" />
-      <text x="64" y="107.5" text-anchor="middle">HTML5</text>
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F5F0F1">
+      <rect x="34" y="98" width="46" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="57" y="113.5" text-anchor="middle">PHP</text>
 
-      <rect x="102" y="92" width="54" height="24" rx="6" fill="#0B1120" stroke="#1D4ED8" stroke-opacity="0.65" stroke-width="1" />
-      <text x="129" y="107.5" text-anchor="middle">CSS3</text>
+      <rect x="88" y="98" width="60" height="24" rx="6" fill="#16090D" stroke="#B51F3B" stroke-opacity="0.7" stroke-width="1" />
+      <text x="118" y="113.5" text-anchor="middle" fill="#F04462">MySQL</text>
 
-      <rect x="164" y="92" width="94" height="24" rx="6" fill="#0B1120" stroke="#1D4ED8" stroke-opacity="0.65" stroke-width="1" />
-      <text x="211" y="107.5" text-anchor="middle">JavaScript</text>
+      <rect x="156" y="98" width="60" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="186" y="113.5" text-anchor="middle">HTML5</text>
 
-      <rect x="266" y="92" width="46" height="24" rx="6" fill="#0B1120" stroke="#1D4ED8" stroke-opacity="0.65" stroke-width="1" />
-      <text x="289" y="107.5" text-anchor="middle">PHP</text>
+      <rect x="224" y="98" width="54" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="251" y="113.5" text-anchor="middle">CSS3</text>
 
-      <rect x="320" y="92" width="60" height="24" rx="6" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1" />
-      <text x="350" y="107.5" text-anchor="middle" fill="#BAE6FD">MySQL</text>
+      <rect x="286" y="98" width="94" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="333" y="113.5" text-anchor="middle">JavaScript</text>
+
+      <rect x="388" y="98" width="82" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="429" y="113.5" text-anchor="middle">Electron</text>
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="134.5" rx="13.5" ry="13.5" fill="none" stroke="url(#card-border)" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="1198.5" height="142.5" rx="13.5" ry="13.5" fill="none" stroke="url(#card-border)" stroke-width="1.5" />
 </svg>

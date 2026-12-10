@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 144" width="1200" height="144" role="img" aria-label="Job Market Analytics &amp; Skill Demand Analysis Platform">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B080A" />
+      <stop offset="55%" stop-color="#14090D" />
+      <stop offset="100%" stop-color="#260A13" />
+    </linearGradient>
+    <radialGradient id="card-glow" cx="92%" cy="18%" r="52%">
+      <stop offset="0%" stop-color="#B51F3B" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#501021" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B080A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B51F3B" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#F04462" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#501021" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F04462" />
+      <stop offset="100%" stop-color="#B51F3B" />
+    </linearGradient>
+    <pattern id="card-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#B8AEB2" stroke-width="0.5" stroke-opacity="0.05" />
+      <circle cx="0" cy="0" r="1" fill="#B51F3B" fill-opacity="0.22" />
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="144" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1200" height="144" fill="url(#card-bg)" />
+    <rect width="1200" height="144" fill="url(#card-grid)" />
+    <rect width="1200" height="144" fill="url(#card-glow)" />
+    <rect x="0" y="20" width="4" height="104" rx="2" fill="url(#accent-bar)" />
+
+    <text x="34" y="44" fill="#F5F0F1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="750" letter-spacing="-0.3">
+      Job Market Analytics &amp; Skill Demand Platform
+    </text>
+    <rect x="536" y="25" width="114" height="22" rx="11" fill="#16090D" stroke="#B51F3B" stroke-opacity="0.65" stroke-width="1" />
+    <text x="593" y="39.5" text-anchor="middle" fill="#F04462" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+      job-analysis
+    </text>
+
+    <text x="1166" y="40" text-anchor="end" fill="#B8AEB2" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">
+      04  //  DATA ANALYTICS PLATFORM
+    </text>
+
+    <text x="34" y="75" fill="#B8AEB2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
+      Data analytics platform ingesting and evaluating technical job postings for skill demand, compensation distributions, and role trends.
+    </text>
+
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#F5F0F1">
+      <rect x="34" y="98" width="68" height="24" rx="6" fill="#16090D" stroke="#B51F3B" stroke-opacity="0.7" stroke-width="1" />
+      <text x="68" y="113.5" text-anchor="middle" fill="#F04462">Python</text>
+
+      <rect x="110" y="98" width="76" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="148" y="113.5" text-anchor="middle">FastAPI</text>
+
+      <rect x="194" y="98" width="96" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="242" y="113.5" text-anchor="middle">PostgreSQL</text>
+
+      <rect x="298" y="98" width="68" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="332" y="113.5" text-anchor="middle">Pandas</text>
+
+      <rect x="374" y="98" width="60" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="404" y="113.5" text-anchor="middle">React</text>
+
+      <rect x="442" y="98" width="94" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="489" y="113.5" text-anchor="middle">TypeScript</text>
+
+      <rect x="544" y="98" width="68" height="24" rx="6" fill="#16090D" stroke="#501021" stroke-width="1" />
+      <text x="578" y="113.5" text-anchor="middle">Docker</text>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="142.5" rx="13.5" ry="13.5" fill="none" stroke="url(#card-border)" stroke-width="1.5" />
+</svg>

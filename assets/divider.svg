@@ -1,47 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
   <defs>
-    <!-- Base Track Gradient -->
+    <!-- Deep Burgundy / Near-Black Base Track -->
     <linearGradient id="track-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" stop-opacity="0" />
-      <stop offset="15%" stop-color="#111D3A" stop-opacity="0.95" />
-      <stop offset="50%" stop-color="#1E3A8A" stop-opacity="0.7" />
-      <stop offset="85%" stop-color="#111D3A" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+      <stop offset="0%" stop-color="#0B080A" stop-opacity="0" />
+      <stop offset="18%" stop-color="#501021" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#B51F3B" stop-opacity="0.55" />
+      <stop offset="82%" stop-color="#501021" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#0B080A" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Animated Blue Shimmer Beam -->
+    <!-- Smooth Galaxy Red -> Soft Crimson Shimmer -->
     <linearGradient id="shimmer-grad" x1="-30%" y1="0%" x2="10%" y2="0%">
-      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0" />
-      <stop offset="30%" stop-color="#3B82F6" stop-opacity="0.95" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
-      <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0" />
-      <animate attributeName="x1" values="-40%;100%" dur="4.5s" repeatCount="indefinite" />
-      <animate attributeName="x2" values="0%;140%" dur="4.5s" repeatCount="indefinite" />
+      <stop offset="0%" stop-color="#501021" stop-opacity="0" />
+      <stop offset="30%" stop-color="#B51F3B" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#F04462" stop-opacity="1" />
+      <stop offset="70%" stop-color="#B51F3B" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#501021" stop-opacity="0" />
+      <animate attributeName="x1" values="-40%;100%" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0%;140%" dur="5.5s" repeatCount="indefinite" />
     </linearGradient>
 
-    <!-- Soft Blue Glow Halo -->
     <linearGradient id="shimmer-halo" x1="-30%" y1="0%" x2="10%" y2="0%">
-      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
-      <animate attributeName="x1" values="-40%;100%" dur="4.5s" repeatCount="indefinite" />
-      <animate attributeName="x2" values="0%;140%" dur="4.5s" repeatCount="indefinite" />
+      <stop offset="0%" stop-color="#501021" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F04462" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#501021" stop-opacity="0" />
+      <animate attributeName="x1" values="-40%;100%" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0%;140%" dur="5.5s" repeatCount="indefinite" />
     </linearGradient>
   </defs>
 
-  <!-- Subtle Horizontal Track -->
   <rect x="0" y="11" width="1200" height="2" rx="1" fill="url(#track-grad)" />
-
-  <!-- Glowing Halo Pass -->
   <rect x="0" y="9" width="1200" height="6" rx="3" fill="url(#shimmer-halo)" />
-
-  <!-- Crisp Animated Gradient Shimmer -->
   <rect x="0" y="11" width="1200" height="2" rx="1" fill="url(#shimmer-grad)" />
 
-  <!-- Center Geometric Diamond Node -->
-  <polygon points="600,6 606,12 600,18 594,12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5">
-    <animate attributeName="stroke" values="#3B82F6;#38BDF8;#06B6D4;#3B82F6" dur="4.5s" repeatCount="indefinite" />
+  <polygon points="600,6 606,12 600,18 594,12" fill="#0B080A" stroke="#F04462" stroke-width="1.4">
+    <animate attributeName="stroke" values="#B51F3B;#F04462;#501021;#F04462;#B51F3B" dur="5.5s" repeatCount="indefinite" />
   </polygon>
-  <circle cx="600" cy="12" r="2" fill="#F8FAFC" />
+  <circle cx="600" cy="12" r="2" fill="#F5F0F1" />
 </svg>
